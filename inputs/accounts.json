@@ -1,0 +1,42 @@
+{
+  "initial": {
+    "domain": "cobalt",
+    "account": "w-15",
+    "password_epoch": 8,
+    "channel": "primary",
+    "session": "cloud-a1",
+    "at": 1
+  },
+  "new-sign-in": {
+    "domain": "cobalt",
+    "account": "w-15",
+    "password_epoch": 8,
+    "channel": "primary",
+    "session": "cloud-a2",
+    "at": 17
+  },
+  "independent": {
+    "domain": "cobalt",
+    "account": "w-15",
+    "password_epoch": 8,
+    "channel": "known-factor",
+    "session": "verified-b1",
+    "at": 28
+  },
+  "reset": {
+    "domain": "cobalt",
+    "account": "w-15",
+    "password_epoch": 9,
+    "channel": "helpdesk",
+    "session": "reset-c2",
+    "at": 33
+  },
+  "neighbor": {
+    "domain": "amber",
+    "account": "w-15",
+    "password_epoch": 8,
+    "channel": "primary",
+    "session": "cloud-z1",
+    "at": 1
+  }
+}

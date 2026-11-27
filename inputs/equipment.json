@@ -1,0 +1,20 @@
+{
+  "historic": {
+    "permit": "perm-17",
+    "domain": "cobalt",
+    "account": "w-15",
+    "password_epoch": 8,
+    "checked_ref": "r-90",
+    "at": 6,
+    "asset": "bench-9"
+  },
+  "pending": {
+    "permit": "perm-40",
+    "domain": "cobalt",
+    "account": "w-15",
+    "password_epoch": 8,
+    "checked_ref": "r-94",
+    "at": 19,
+    "asset": "bench-9"
+  }
+}

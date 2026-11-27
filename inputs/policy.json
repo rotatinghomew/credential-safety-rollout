@@ -1,0 +1,29 @@
+{
+  "in-use": {
+    "domain": "cobalt",
+    "version": "set-3",
+    "required_at": 0,
+    "state": "active",
+    "routine_limit_s": 40
+  },
+  "staging": {
+    "domain": "cobalt",
+    "version": "set-4",
+    "at": 20,
+    "state": "preparing"
+  },
+  "activate": {
+    "domain": "cobalt",
+    "version": "set-4",
+    "required_at": 35,
+    "state": "active",
+    "routine_limit_s": 32
+  },
+  "double-check": {
+    "domain": "cobalt",
+    "version": "set-4",
+    "from": 24,
+    "until": 35,
+    "scope": "password-change"
+  }
+}

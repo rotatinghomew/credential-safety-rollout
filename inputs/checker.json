@@ -1,0 +1,78 @@
+{
+  "old-clear": {
+    "domain": "cobalt",
+    "checked_ref": "r-90",
+    "version": "set-3",
+    "verdict": "clear",
+    "at": 3,
+    "trusted_for_s": 35
+  },
+  "finding": {
+    "domain": "cobalt",
+    "checked_ref": "r-94",
+    "version": "set-3",
+    "verdict": "matched",
+    "at": 18,
+    "trusted_for_s": 60
+  },
+  "stalled": {
+    "domain": "cobalt",
+    "checked_ref": "r-97",
+    "version": "set-4",
+    "verdict": "unavailable",
+    "at": 22
+  },
+  "candidate-clear": {
+    "domain": "cobalt",
+    "checked_ref": "r-98",
+    "version": "set-3",
+    "verdict": "clear",
+    "at": 31,
+    "trusted_for_s": 35
+  },
+  "rewrite": {
+    "domain": "cobalt",
+    "target": "r-94",
+    "version": "set-4",
+    "verdict": "clear",
+    "at": 41,
+    "trusted_for_s": 35
+  },
+  "unrelated": {
+    "domain": "amber",
+    "checked_ref": "r-94",
+    "version": "set-3",
+    "verdict": "matched",
+    "at": 17,
+    "trusted_for_s": 60
+  },
+  "candidate-unavailable": {
+    "domain": "cobalt",
+    "checked_ref": "r-98b",
+    "version": "set-4",
+    "verdict": "unavailable",
+    "at": 32
+  },
+  "requests": {
+    "r-90": {
+      "session": "cloud-a1",
+      "password_epoch": 8,
+      "intent": "signin"
+    },
+    "r-94": {
+      "session": "cloud-a2",
+      "password_epoch": 8,
+      "intent": "signin"
+    },
+    "r-98": {
+      "session": "verified-b1",
+      "prior_epoch": 8,
+      "intent": "pw-change-03"
+    },
+    "r-98b": {
+      "session": "verified-b1",
+      "prior_epoch": 8,
+      "intent": "pw-change-03"
+    }
+  }
+}
