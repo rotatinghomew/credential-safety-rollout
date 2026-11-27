@@ -44,7 +44,8 @@
     "version": "set-3",
     "verdict": "matched",
     "at": 17,
-    "trusted_for_s": 60
+    "trusted_for_s": 60,
+    "request_record": "r-amber-94"
   },
   "candidate-unavailable": {
     "domain": "cobalt",
@@ -73,6 +74,28 @@
       "session": "verified-b1",
       "prior_epoch": 8,
       "intent": "pw-change-03"
+    },
+    "r-110": {
+      "domain": "cobalt",
+      "account": "w-15",
+      "session": "cloud-a3",
+      "password_epoch": 9,
+      "intent": "signin"
+    },
+    "r-amber-94": {
+      "domain": "amber",
+      "account": "w-15",
+      "session": "cloud-z1",
+      "password_epoch": 8,
+      "intent": "signin"
     }
+  },
+  "post-reset-check": {
+    "domain": "cobalt",
+    "checked_ref": "r-110",
+    "version": "set-4",
+    "verdict": "clear",
+    "at": 38,
+    "trusted_for_s": 25
   }
 }

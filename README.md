@@ -7,7 +7,7 @@
 `inputs/` 中每份 JSON 以该来源自己的记录编号为键。记录编号作用于对应来源，检测时可同时查询原始编号与业务引用。相关内容均为合成，回环只读来源用于本机开发。
 
 - `accounts.json`。domain 与 account 构成域内账号，password_epoch 区分独立口令。核对记录使用不透明引用，标注所核验的身份、通道和版本。可信登录事实与独立恢复事实分别登记。
-- `checker.json`。checked_ref 是演练核对请求引用，只能按一次特定请求查。report 的 verdict 包括 matched、clear、unavailable。trusted_for_s 是检查方愿意为本次明确结论负责的最长期限。rewrite 的 target 标识被正式纠正的结论。版本及域为响应的一部分。 requests 为钩连本机受控核对端的调用记录，仅供拟制的源端和管理端使用。双检查中的两个响应指向同一个待设置意图与原口令代次。
+- `checker.json`。checked_ref 是演练核对请求引用，只能按一次特定请求查。report 的 verdict 包括 matched、clear、unavailable。trusted_for_s 是检查方愿意为本次明确结论负责的最长期限。rewrite 的 target 标识被正式纠正的结论。版本及域为响应的一部分。 requests 记录本机受控核对端收过的模拟调用，供联调身份服务和检查端使用。checked_ref 只在域内标识请求，request_record 可指定合成资料中调用记录的独立索引。双检查中的两个响应指向同一个待设置意图与原口令代次。
 - `policy.json`。版本准备与生效分开报告。required_at 指此时起设备操作要求当前可用检查。允许接续普通工作的秒数由机构证据有效期和本地约定共同约束。
 - `equipment.json`。能力授予产生独立记录。使用能力或重查能力需要当前域和口令状态，历史设备申请仍可按实际发生时的依据回查。
 

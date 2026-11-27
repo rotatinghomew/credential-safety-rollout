@@ -38,5 +38,13 @@
     "channel": "primary",
     "session": "cloud-z1",
     "at": 1
+  },
+  "post-reset-primary": {
+    "domain": "cobalt",
+    "account": "w-15",
+    "password_epoch": 9,
+    "channel": "primary",
+    "session": "cloud-a3",
+    "at": 37
   }
 }
