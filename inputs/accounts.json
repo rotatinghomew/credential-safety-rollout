@@ -29,7 +29,8 @@
     "password_epoch": 9,
     "channel": "helpdesk",
     "session": "reset-c2",
-    "at": 33
+    "at": 33,
+    "demo_password": "example-blue-fir-9"
   },
   "neighbor": {
     "domain": "amber",
@@ -46,5 +47,19 @@
     "channel": "primary",
     "session": "cloud-a3",
     "at": 37
+  },
+  "seed-cobalt": {
+    "domain": "cobalt",
+    "account": "w-15",
+    "password_epoch": 8,
+    "demo_password": "example-blue-fir-8",
+    "at": 0
+  },
+  "seed-amber": {
+    "domain": "amber",
+    "account": "w-15",
+    "password_epoch": 8,
+    "demo_password": "example-amber-pine-8",
+    "at": 0
   }
 }

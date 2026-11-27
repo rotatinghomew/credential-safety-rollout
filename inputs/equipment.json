@@ -6,7 +6,8 @@
     "password_epoch": 8,
     "checked_ref": "r-90",
     "at": 6,
-    "asset": "bench-9"
+    "asset": "bench-9",
+    "state": "accepted"
   },
   "pending": {
     "permit": "perm-40",
@@ -15,6 +16,7 @@
     "password_epoch": 8,
     "checked_ref": "r-94",
     "at": 19,
-    "asset": "bench-9"
+    "asset": "bench-9",
+    "state": "requested"
   }
 }

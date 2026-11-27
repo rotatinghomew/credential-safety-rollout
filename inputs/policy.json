@@ -25,5 +25,12 @@
     "from": 24,
     "until": 35,
     "scope": "password-change"
+  },
+  "amber-current": {
+    "domain": "amber",
+    "version": "set-3",
+    "required_at": 0,
+    "state": "active",
+    "routine_limit_s": 30
   }
 }
